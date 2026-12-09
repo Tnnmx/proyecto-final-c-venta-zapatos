@@ -1,4 +1,4 @@
-# Proyecto final — Venta de zapatos marti
+# Proyecto final — Venta de zapatos
 
 Sistema en C para gestionar la venta de zapatos, proyecto final individual de
 Introducción a la Ingeniería de Software (2026-II), UACM.
@@ -10,7 +10,7 @@ Alumno: Tonatiuh Francisco del Pilar.
 - Alta de productos y búsqueda por código.
 - Registro de ventas con descuento de inventario.
 - Inventario y listado de ventas.
--  (`productos.txt`, `ventas.txt`).
+- Guarda los datos en archivos  (`productos.txt`, `ventas.txt`).
 
 ## Temas aplicados
 
