@@ -1,0 +1,4 @@
+101|Tenis Runner|28|899.50|8
+102|Tenis Deportivo|26|649.00|7
+103|Zapato Casual|25|749.00|6
+104|Bota Senderismo|27|1199.00|5
