@@ -26,8 +26,13 @@ structs (`Producto` / `Venta`) y archivos.
 gcc -Wall -Wextra -o venta_zapatos venta_zapatos.c
 ./venta_zapatos
 ```
-
 Compila sin warnings con `gcc -Wall -Wextra` 
+
+
+git clone https://github.com/Tnnmx/proyecto-final-c-venta-zapatos.git
+cd proyecto-final-c-venta-zapatos
+gcc -Wall -Wextra -o venta_zapatos venta_zapatos.c
+./venta_zapatos
 
 ## Menú
 
